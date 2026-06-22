@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- RSS icon silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,52m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,42a12,12 0,0 1,24 0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,42v-2a14,14 0,0 1,28 0v2"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M30,38a18,18 0,0 1,36 0v2"/>
+    <!-- Inner waves -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,62h-6a14,14 0,0 1,14 -14v6a8,8 0,0 0,-8 8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,62h-6a8,8 0,0 1,8 -8v6z"/>
+    <!-- Antenna -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34l8,-8l-4,-4l-8,8z"/>
+</vector>
